@@ -45,8 +45,15 @@ permalink: /
 </p> -->
 
 <p class="text-center" style="font-size:24px; margin:30px 0;">
+  <strong>Applications Open:</strong>
+  <a href="/vacancies#for-mds-who-would-like-to-do-a-phd" style="color:#E74C3C;">
+    Elmezzi PhD Program for MDs at the Feinstein Institutes. Apply by February 1, 2027
+  </a>
+</p>
+
+<p class="text-center" style="font-size:24px; margin:30px 0;">
   <strong>Recruitment Open:</strong>
-  <a href="/downloads/lifus_trial_flyer.png">
+  <a href="/downloads/lifus_trial_flyer.png" style="color:#E74C3C;">
     Clinical Trial: Low-Intensity Ultrasonic Brain Stimulation for Investigational Treatment of Refractory Fibromyalgia
   </a>
 </p>
